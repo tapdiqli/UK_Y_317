@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 120" width="480" height="120">
+  <defs>
+    <linearGradient id="goldGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C5A059" />
+      <stop offset="50%" stop-color="#FDF1B8" />
+      <stop offset="100%" stop-color="#9C7733" />
+    </linearGradient>
+    <linearGradient id="redGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7B0D1E" />
+      <stop offset="100%" stop-color="#4A0510" />
+    </linearGradient>
+  </defs>
+
+  <!-- Crown Emblem -->
+  <g transform="translate(10, 10)">
+    <path d="M20,70 L30,40 L45,55 L60,20 L75,55 L90,40 L100,70 Z" fill="url(#goldGradient)" />
+    <path d="M25,75 L95,75 L90,85 L30,85 Z" fill="url(#redGradient)" />
+    <circle cx="30" cy="40" r="3" fill="#FFF" />
+    <circle cx="60" cy="20" r="4" fill="#FFF" />
+    <circle cx="90" cy="40" r="3" fill="#FFF" />
+  </g>
+
+  <!-- Brand Text -->
+  <text x="130" y="55" font-family="'Playfair Display', serif" font-size="36" font-weight="bold" fill="url(#goldGradient)" letter-spacing="1">WESTMINSTER</text>
+  <text x="130" y="90" font-family="'Lora', serif" font-size="24" fill="#FFFFFF" letter-spacing="4">W I N S</text>
+</svg>

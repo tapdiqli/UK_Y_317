@@ -1,0 +1,21 @@
+<a [href]="trackedCtaLink" class="premium-panel-link">
+  <article class="premium-panel">
+    <div class="panel-top">
+      <img [src]="logoUrl" [alt]="brandName + ' logo'" class="brand-logo">
+
+      <div class="rating-container">
+        <span class="rating-score">{{ ratingDisplay }}<span class="score-max">/10</span></span>
+        <span class="rating-stars" [attr.aria-label]="starsDisplay">{{ starsDisplay }}</span>
+      </div>
+    </div>
+
+    <div class="panel-bottom">
+      <p class="bonus-text">{{ bonusText }}</p>
+
+      <span class="btn-cta">
+        Claim Offer Now
+        <span class="cta-arrow">→</span>
+      </span>
+    </div>
+  </article>
+</a>

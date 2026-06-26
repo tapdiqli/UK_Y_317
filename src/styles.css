@@ -1,0 +1,270 @@
+/* You can add global styles to this file, and also import other style files */
+:root {
+  /* Brand Colors */
+  --color-black: #0a0a0a;
+  --color-gold: #d4af37; /* Metallic Gold */
+  --color-red: #800000;  /* Deep Maroon/Red */
+  --color-white: #ffffff;
+  
+  /* Typography */
+  --font-primary: 'Playfair Display', serif;
+  --font-secondary: 'Lora', serif;
+  
+  /* Shared Values */
+  --site-max-width: 1280px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-secondary);
+  background-color: var(--color-black);
+  color: var(--color-white);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-primary);
+  font-weight: 700;
+  color: var(--color-gold);
+}
+
+a {
+  color: var(--color-gold);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #f9d976;
+}
+
+/* Base button styles */
+.btn-primary {
+  background-color: var(--color-gold);
+  color: var(--color-black);
+  font-family: var(--font-primary);
+  font-weight: bold;
+  padding: 14px 28px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.3), 0 1px 3px rgba(0,0,0,0.2);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-primary:hover {
+  background-color: #f9d976;
+  box-shadow: 0 6px 12px rgba(212, 175, 55, 0.4), 0 2px 4px rgba(212, 175, 55, 0.2);
+  transform: translateY(-2px);
+}
+
+.btn-primary:active {
+  transform: translateY(1px);
+  box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}.main-content {
+  min-height: calc(100vh - 100px);
+}
+
+.section-container {
+  max-width: var(--site-max-width);
+  margin: 0 auto;
+  padding: 4rem 1rem;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.section-subtitle {
+  color: #ccc;
+  font-size: 1.1rem;
+  letter-spacing: 1px;
+}
+
+.text-center {
+  text-align: center;
+}
+
+/* Premium Selection Section */
+.premium-selection {
+  background-image: radial-gradient(circle at center, #1a1a1a 0%, #0a0a0a 100%);
+  border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+.premium-selection .section-container {
+  padding-top: 2rem;
+}
+
+.premium-selection .section-header {
+  margin-bottom: 2rem;
+}
+
+/* About Section */
+.about-section {
+  background-color: #0a0a0a;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.about-content p {
+  color: #bbb;
+  margin-bottom: 1.5rem;
+  font-size: 1.1rem;
+}
+
+.standards-list {
+  margin-top: 2.5rem;
+}
+
+.standard-item {
+  margin-bottom: 1.5rem;
+}
+
+.gold-accent {
+  color: var(--color-gold);
+  font-family: var(--font-primary);
+  font-weight: bold;
+  font-size: 1.2rem;
+  display: block;
+  margin-bottom: 0.2rem;
+}
+
+.standard-item h4 {
+  color: var(--color-white);
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.standard-item p {
+  font-size: 0.95rem;
+  margin-bottom: 0;
+}
+
+.about-image-container {
+  position: relative;
+}
+
+.gold-frame {
+  padding: 1rem;
+  border: 2px solid var(--color-gold);
+  border-radius: 4px;
+  position: relative;
+}
+
+.gold-frame::before {
+  content: '';
+  position: absolute;
+  top: -10px;
+  left: -10px;
+  width: 40px;
+  height: 40px;
+  border-top: 2px solid var(--color-gold);
+  border-left: 2px solid var(--color-gold);
+}
+
+.gold-frame::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  right: -10px;
+  width: 40px;
+  height: 40px;
+  border-bottom: 2px solid var(--color-gold);
+  border-right: 2px solid var(--color-gold);
+}
+
+.placeholder-image {
+  background: linear-gradient(45deg, #111 0%, #222 100%);
+  aspect-ratio: 4/5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 2px;
+}
+
+.placeholder-image span {
+  color: var(--color-gold);
+  font-family: var(--font-primary);
+  font-size: 1.5rem;
+  letter-spacing: 2px;
+  opacity: 0.5;
+  text-transform: uppercase;
+}
+
+/* FAQ Section */
+.faq-section {
+  background-color: #0f0f0f;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.faq-accordion {
+  max-width: var(--site-max-width);
+  margin: 0 auto;
+}
+
+.faq-item {
+  border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+  padding: 1.5rem 0;
+}
+
+.faq-question {
+  color: var(--color-gold);
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  cursor: pointer;
+}
+
+.faq-answer {
+  color: #aaa;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* Mobile Responsive */
+@media (max-width: 900px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+  
+  .about-image-container {
+    order: -1; /* Move image above text on mobile */
+    max-width: 400px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .section-container {
+    padding: 3rem 1rem;
+  }
+  
+  .section-title {
+    font-size: 2rem;
+  }
+}
